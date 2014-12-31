@@ -11,20 +11,20 @@
  - deleteComment
  - scrolling
  - clearEditor
- - lang
- - type
- - server_host
- - server_port
- - timeout
- - retry
- - module_path
- - module_srl
- - current_url
- - request_uri
- - current_mid
- - document_srl
- - member_srl
- - SIO_VERSION
+ - [lang](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfiglang)
+ - [type](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigtype)
+ - [server_host](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigserver_host)
+ - [server_port](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigserver_port)
+ - [timeout](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigtimeout)
+ - [retry](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigretry)
+ - [module_path](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigmodule_path)
+ - [module_srl](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigmodule_srl)
+ - [current_url](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigcurrent_url)
+ - [request_uri](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigrequest_uri)
+ - [current_mid](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigcurrent_mid)
+ - [document_srl](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigdocument_srl)
+ - [member_srl](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigmember_srl)
+ - [SIO_VERSION](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigsio_version)
 
 ***
 
