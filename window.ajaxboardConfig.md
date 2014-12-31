@@ -1,2 +1,16 @@
 # 목차
 - window.ajaxboardConfig
+ - lang
+ - type
+ - server_host
+ - server_port
+ - timeout
+ - retry
+ - module_path
+ - module_srl
+ - current_url
+ - request_uri
+ - current_mid
+ - document_srl
+ - member_srl
+ - SIO_VERSION
