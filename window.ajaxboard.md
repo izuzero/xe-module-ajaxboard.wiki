@@ -11,3 +11,47 @@
  - deleteComment
  - scrolling
  - clearEditor
+
+***
+
+## window.ajaxboard.getUid
+
+***
+
+## window.ajaxboard.generateUid
+
+***
+
+## window.ajaxboard.insertTrigger
+
+***
+
+## window.ajaxboard.getTriggers
+
+***
+
+## window.ajaxboard.triggerCall
+
+***
+
+## window.ajaxboard.ajax
+
+***
+
+## window.ajaxboard.connect
+
+***
+
+## window.ajaxboard.deleteDocument
+
+***
+
+## window.ajaxboard.deleteComment
+
+***
+
+## window.ajaxboard.scrolling
+
+***
+
+## window.ajaxboard.clearEditor
