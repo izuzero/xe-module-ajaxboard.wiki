@@ -1,0 +1,13 @@
+# 목차
+- window.ajaxboard
+ - getUid
+ - generateUid
+ - insertTrigger
+ - getTriggers
+ - triggerCall
+ - ajax
+ - connect
+ - deleteDocument
+ - deleteComment
+ - scrolling
+ - clearEditor
