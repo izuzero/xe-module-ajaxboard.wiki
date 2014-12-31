@@ -5,6 +5,6 @@
 2. [플러그인](https://github.com/izuzero/xe-module-ajaxboard-plugins)
  - [Sketchbook5 게시판 대응 플러그인](https://github.com/izuzero/xe-module-ajaxboard-plugins/tree/master/sketchbook5)
 3. 개발자 매뉴얼
- - window.console
- - window.ajaxboard
- - window.ajaxboardConfig
+ - [window.console](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.console)
+ - [window.ajaxboard](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboard)
+ - [window.ajaxboardConfig](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig)
