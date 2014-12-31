@@ -1,16 +1,16 @@
 # 목차
 - window.ajaxboard
- - getUid
- - generateUid
- - insertTrigger
- - getTriggers
- - triggerCall
- - ajax
- - connect
- - deleteDocument
- - deleteComment
- - scrolling
- - clearEditor
+ - [getUid](#user-content-windowajaxboardgetuid)
+ - [generateUid](#user-content-windowajaxboardgenerateuid)
+ - [insertTrigger](#user-content-windowajaxboardinserttrigger)
+ - [getTriggers](#user-content-windowajaxboardgettriggers)
+ - [triggerCall](#user-content-windowajaxboardtriggercall)
+ - [ajax](#user-content-windowajaxboardajax)
+ - [connect](#user-content-windowajaxboardconnect)
+ - [deleteDocument](#user-content-windowajaxboarddeletedocument)
+ - [deleteComment](#user-content-windowajaxboarddeletecomment)
+ - [scrolling](#user-content-windowajaxboardscrolling)
+ - [clearEditor](#user-content-windowajaxboardcleareditor)
  - [lang](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfiglang)
  - [type](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigtype)
  - [server_host](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigserver_host)
