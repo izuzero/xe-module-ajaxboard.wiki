@@ -6,7 +6,6 @@
  - [server_port](#user-content-windowajaxboardconfigserver_port)
  - [timeout](#user-content-windowajaxboardconfigtimeout)
  - [retry](#user-content-windowajaxboardconfigretry)
- - [module_path](#user-content-windowajaxboardconfigmodule_path)
  - [module_srl](#user-content-windowajaxboardconfigmodule_srl)
  - [current_url](#user-content-windowajaxboardconfigcurrent_url)
  - [request_uri](#user-content-windowajaxboardconfigrequest_uri)
@@ -38,10 +37,6 @@
 ***
 
 ## window.ajaxboardConfig.retry
-
-***
-
-## window.ajaxboardConfig.module_path
 
 ***
 
