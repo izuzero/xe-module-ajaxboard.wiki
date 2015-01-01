@@ -17,7 +17,6 @@
  - [server_port](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigserver_port)
  - [timeout](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigtimeout)
  - [retry](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigretry)
- - [module_path](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigmodule_path)
  - [module_srl](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigmodule_srl)
  - [current_url](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigcurrent_url)
  - [request_uri](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboardConfig#user-content-windowajaxboardconfigrequest_uri)
