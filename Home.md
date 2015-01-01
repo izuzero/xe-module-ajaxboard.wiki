@@ -4,6 +4,7 @@
  - [웹소켓 연동하기](https://github.com/izuzero/xe-module-ajaxboard/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
 2. [플러그인](https://github.com/izuzero/xe-module-ajaxboard-plugins)
  - [Sketchbook5 게시판 대응 플러그인](https://github.com/izuzero/xe-module-ajaxboard-plugins/tree/master/sketchbook5)
+ - [FlatMobile 게시판 대응 플러그인](https://github.com/izuzero/xe-module-ajaxboard-plugins/tree/master/flat)
 3. 개발자 매뉴얼
  - [window.console](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.console)
  - [window.ajaxboard](https://github.com/izuzero/xe-module-ajaxboard/wiki/window.ajaxboard)
